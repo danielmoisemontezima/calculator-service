@@ -9,6 +9,6 @@ import (
 
 func main() {
     http.HandleFunc("/calculate", handlers.Calculate)
-    log.Println("Calculator service running on port 8080...")
+    log.Println("Calculator service running on port 8080... auc")
     log.Fatal(http.ListenAndServe(":8080", nil))
 }
